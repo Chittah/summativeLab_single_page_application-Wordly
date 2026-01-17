@@ -1,0 +1,109 @@
+# Wordly - Git Ignore File
+
+# Operating System
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# IDE and Editor
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+*.code-workspace
+*.swp
+*.swo
+*~
+.vim/
+
+# Node.js (if using npm for future enhancements)
+node_modules/
+npm-debug.log
+yarn-error.log
+package-lock.json
+yarn.lock
+
+# Python (if using Python server)
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.env
+
+# Build artifacts
+dist/
+build/
+*.min.js
+*.min.css
+
+# Testing
+coverage/
+.nyc_output/
+*.lcov
+
+# OS-specific
+.AppleDouble
+.LSOverride
+.TemporaryItems
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Misc
+.cache/
+.temp/
+temp/
+tmp/
+*.orig
+*.bak
+
+# Local development
+.local/
+.env.local
+.env.*.local
+
+# Testing coverage
+coverage/
+.coverage
+
+# IDE specific
+.vscode/settings.json
+.vscode/launch.json
+
+# Documentation generation
+docs/_build/
+site/
+
+# Compressed archives
+*.zip
+*.tar
+*.tar.gz
+
+# Keep important files tracked
+!.gitkeep
+!.editorconfig
+
+# Allow keeping certain config files as examples
+# !.env.example

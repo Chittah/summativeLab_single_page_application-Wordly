@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Wordly - A real-time dictionary application providing definitions, pronunciations, synonyms, and audio playback.">
+    <title>Wordly - Dictionary Application</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header Section -->
+        <header class="header">
+            <div class="header-content">
+                <h1 class="app-title">Wordly</h1>
+                <p class="app-tagline">Discover words, meanings, and more</p>
+            </div>
+        </header>
+
+        <!-- Main Content Section -->
+        <main class="main-content">
+            <!-- Search Section -->
+            <section class="search-section" aria-label="Word search">
+                <form class="search-form" id="searchForm">
+                    <div class="search-input-group">
+                        <input 
+                            type="text" 
+                            id="searchInput" 
+                            class="search-input" 
+                            placeholder="Search a word..." 
+                            aria-label="Enter a word to search"
+                            autocomplete="off"
+                            required
+                        >
+                        <button 
+                            type="submit" 
+                            class="search-button" 
+                            aria-label="Search for the word"
+                        >
+                            <span class="button-text">Search</span>
+                            <span class="button-icon">🔍</span>
+                        </button>
+                    </div>
+                    <div class="search-suggestions" id="suggestions" aria-live="polite"></div>
+                </form>
+            </section>
+
+            <!-- Loading Indicator -->
+            <div class="loading-indicator" id="loadingIndicator" hidden>
+                <div class="spinner"></div>
+                <p>Searching for the word...</p>
+            </div>
+
+            <!-- Error Message Section -->
+            <section class="error-section" id="errorSection" hidden aria-live="assertive">
+                <div class="error-message">
+                    <span class="error-icon">⚠️</span>
+                    <div class="error-content">
+                        <h2 class="error-title">Word not found</h2>
+                        <p class="error-text" id="errorText"></p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Results Section -->
+            <section class="results-section" id="resultsSection" hidden>
+                <!-- Word Header -->
+                <div class="word-header">
+                    <div class="word-title-group">
+                        <h2 class="word-title" id="wordTitle"></h2>
+                        <p class="word-phonetic" id="wordPhonetic"></p>
+                    </div>
+                    <button 
+                        class="audio-button" 
+                        id="audioButton" 
+                        aria-label="Play pronunciation"
+                        title="Play pronunciation"
+                    >
+                        <span class="audio-icon">🔊</span>
+                    </button>
+                </div>
+
+                <!-- Audio Element (Hidden) -->
+                <audio id="audioPlayer" preload="auto"></audio>
+
+                <!-- Meanings Section -->
+                <section class="meanings-section" id="meaningsSection">
+                    <div id="meaningsContainer"></div>
+                </section>
+
+                <!-- Synonyms Section -->
+                <section class="synonyms-section" id="synonymsSection" hidden>
+                    <h3 class="section-title">Synonyms</h3>
+                    <div class="synonyms-list" id="synonymsList"></div>
+                </section>
+
+                <!-- Source Section -->
+                <section class="source-section" id="sourceSection" hidden>
+                    <h3 class="section-title">Source</h3>
+                    <a 
+                        id="sourceLink" 
+                        class="source-link" 
+                        target="_blank" 
+                        rel="noopener noreferrer"
+                        aria-label="Link to source"
+                    ></a>
+                </section>
+            </section>
+
+            <!-- Empty State -->
+            <div class="empty-state" id="emptyState">
+                <div class="empty-state-icon">📚</div>
+                <h2>Welcome to Wordly</h2>
+                <p>Search for any word to discover definitions, pronunciations, synonyms, and more.</p>
+            </div>
+        </main>
+
+        <!-- Footer Section -->
+        <footer class="footer">
+            <p>&copy; 2026 Wordly. Powered by <a href="https://dictionaryapi.dev" target="_blank" rel="noopener noreferrer">Free Dictionary API</a></p>
+        </footer>
+    </div>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
